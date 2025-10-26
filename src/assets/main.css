@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #1a1a1a;
+}
+
+#app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  overflow: auto;
+  background-image: url('./image/one-piece-wallpaper.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+}
+
+.registration-form {
+  position: relative;
+  z-index: 2;
+  padding: 1.75rem;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 400px;
+  background-color: #0f1113;
+  border: 1px solid rgba(255,255,255,0.04);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.password-form-group {
+  display: block;
+}
+
+.password-form-group .password-wrapper {
+  margin-top: 0.25rem;
+}
+
+.password-form-group .toggle-password {
+  position: absolute;
+  right: 0.4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0.35rem; 
+  z-index: 3;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.45rem;
+  font-weight: 400;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 3rem; 
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  min-height: 44px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #e50914;
+}
+
+.toggle-password {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.password-form-group .toggle-password:focus {
+  outline: 2px solid rgba(229,9,20,0.25);
+  outline-offset: 2px;
+}
+
+.password-form-group .toggle-password:hover {
+  background-color: rgba(255,255,255,0.03);
+}
+
+.toggle-password svg {
+  width: 16px;
+  height: 16px;
+  fill: #ccc;
+  transition: fill 0.2s;
+}
+
+.toggle-password:hover svg,
+.password-form-group .toggle-password:focus svg {
+  fill: #fff;
+}
+
+.registration-form .submit-button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(180deg,#ff3a2f 0%, #e50914 100%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.12s ease;
+  box-shadow: 0 6px 18px rgba(229,9,20,0.18);
+}
+.registration-form .submit-button:active {
+  transform: translateY(1px);
+}
+.registration-form .submit-button:hover {
+  filter: brightness(1.03);
+}
+
+button {
+  background: transparent;
+  border: none;
+}
+
+@media (max-width: 420px) {
+  .registration-form {
+    padding: 1.25rem;
+    max-width: 360px;
+    margin: 0 0.5rem;
+  }
+
+  #app {
+    padding: 1.25rem 0.75rem;
+  }
+}
